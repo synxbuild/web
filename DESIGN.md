@@ -4,7 +4,7 @@
 >
 > - Anexo A.2. Define la dirección: sans geométrica, editorial minimalista, grilla precisa, contraste fuerte, énfasis en "synx" y la X como cruce.
 > - Identidad real, leída el 2026-10-27 de `D:\Laureano\Desktop\1. Synx Build`:
->   - `Sistema Operativo/app/css/default.css`, `dark.css`;
+>   - `synx-app/app/css/default.css`, `dark.css`;
 >   - `components/auth/login.css`;
 >   - `lib/email/marca.ts`;
 >   - `public/brand/`.
