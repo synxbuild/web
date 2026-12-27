@@ -1,6 +1,6 @@
 # Logos — synx build
 
-Copiados de `D:\Laureano\Desktop\1. Synx Build\Sistema Operativo\public\brand\` el 2026-10-27.
+Copiados de `D:\Laureano\Desktop\1. Synx Build\synx-app\public\brand\` el 2026-10-27.
 
 | Archivo | Qué es | Para qué fondo |
 |---|---|---|
